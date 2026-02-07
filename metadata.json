@@ -1,0 +1,20 @@
+{
+  "name": "Smart Medication Reminder Alerts",
+  "short_name": "SmartMed",
+  "description": "Smart medication reminder alerts specifically designed for elderly and disabled individuals, featuring AI-powered prescription scanning and voice assistance.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3028/3028543.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#f8fafc",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
